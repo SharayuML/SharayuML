@@ -71,6 +71,5 @@ I build web applications end to end, from backend APIs to React interfaces, and 
 
 <div align="center">
 
-Open to interesting problems and good conversations. My inbox is the best place to start.
 
 </div>
